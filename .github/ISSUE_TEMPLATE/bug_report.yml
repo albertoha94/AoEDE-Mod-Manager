@@ -1,0 +1,62 @@
+name: Bug report
+description: Something in AoE:DE Mod Launcher does not work as expected.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please fill in what you can; the log line and the steps help the most.
+        **Data mods** (anything in `Data\`, such as `empires.dat`) crash the game in online play by design:
+        untick them and press Apply before playing online.
+  - type: input
+    id: version
+    attributes:
+      label: Launcher version
+      description: The first line of the log (click "Log" to show it), for example `AoE:DE Mod Launcher 1.1 (build 15)`.
+      placeholder: AoE:DE Mod Launcher 1.1 (build 15)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: The buttons you clicked or the ZIP you dragged, step by step.
+      placeholder: |
+        1. Dragged "Simple Mod.zip" onto the mod list
+        2. Pressed Apply enabled mods
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Include the exact text of any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+  - type: textarea
+    id: mods
+    attributes:
+      label: Mods involved
+      description: Name and version of the mods (and where you got them, for example the official mod site).
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Click the copy button next to "Log" and paste the whole log here.
+      render: text
+  - type: input
+    id: game
+    attributes:
+      label: Game build and Windows version
+      description: The game build is in the launcher's log or the game's main menu.
+      placeholder: Build 97381, Windows 11
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag images here if they help.

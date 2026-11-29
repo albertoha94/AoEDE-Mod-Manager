@@ -1,7 +1,7 @@
-AoE:DE Mod Manager - freeware license
+AoE:DE Mod Launcher (formerly AoE:DE Mod Manager) - freeware license
 Copyright (c) 2026 albertoha94. All rights reserved.
 
-You may download and use AoEDE_ModManager.exe free of charge, for personal use, and share unmodified copies
+You may download and use AoEDE Mod Launcher.exe (and AoEDE_ModManager.exe) free of charge, for personal use, and share unmodified copies
 of it free of charge, as long as this license comes with it.
 
 You may not sell it, modify it, or present it as your own work.
